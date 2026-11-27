@@ -25,5 +25,5 @@ SRC-IP,10.37.96.33,PROXY,"notification-text=\"devbox5 场景\"","notification-in
 SRC-IP,10.37.103.186,PROXY,"notification-text=\"devbox6 场景\"","notification-interval=60"
 
 [Host]
-*.byted.org = server:system
+*.byted.org = server:127.0.0.1
 *.bytedance.net = server:system
