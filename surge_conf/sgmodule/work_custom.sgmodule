@@ -24,6 +24,10 @@ SRC-IP,10.37.103.158,PROXY,"notification-text=\"devbox4 场景\"","notification-
 SRC-IP,10.37.96.33,PROXY,"notification-text=\"devbox5 场景\"","notification-interval=60"
 SRC-IP,10.37.103.186,PROXY,"notification-text=\"devbox6 场景\"","notification-interval=60"
 
+[Script]
+# *.byted.org DNS: the network's 10.x DNS at the company, Feilian's 127.0.0.1 elsewhere
+byted-dns = type=dns,script-path=../Modules/scripts/byted-dns.js
+
 [Host]
-*.byted.org = server:127.0.0.1
+*.byted.org = script:byted-dns
 *.bytedance.net = server:system
