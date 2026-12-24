@@ -1,6 +1,6 @@
 #!name=SideStore EMProxy Loopback
 #!desc=代替 LocalDevVPN 供 SideStore 续签，适用于已移除 reflect 的 Surge iOS 6.1+。需先在主配置 [Proxy] 加一行：SideStore EMP = wireguard, section-name=sidestore-emp；SideStore 中打开 EMProxy (WireGuard) Server，关闭 Use Local VPN，Device IP 填 10.7.0.1
-#!category=conf
+#!category=tools
 #!system=ios
 
 [General]
