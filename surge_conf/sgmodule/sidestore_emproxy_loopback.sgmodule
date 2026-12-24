@@ -4,13 +4,13 @@
 #!system=ios
 
 [General]
-ipv6-vif = disabled
+# ipv6-vif = disabled
 # 主配置若排除了 10.0.0.0/8，靠这一行让 10.7.0.1 仍进入 Surge
 tun-included-routes = %INSERT% 10.7.0.1/32
 
 [Rule]
-SRC-IP,10.7.0.1,DIRECT
-IP-CIDR,10.7.0.1/32,SideStore EMP,no-resolve
+# SRC-IP,10.7.0.1,DIRECT
+# IP-CIDR,10.7.0.1/32,SideStore EMP,no-resolve
 
 # 对端是 SideStore 内置的 em_proxy；密钥取自 SideStore 官方公开的 SideStore.conf
 [WireGuard sidestore-emp]
