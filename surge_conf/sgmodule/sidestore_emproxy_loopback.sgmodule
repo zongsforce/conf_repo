@@ -19,4 +19,4 @@ self-ip = 10.7.0.10
 allow-peer-access = true
 # 49152 是 iOS 远程配对服务，配对后的隧道端口在 49152-65535 内随机；5900-5909 是 Surge 的默认值
 peer-passthrough-ports = 5900-5909, 49152-65535
-peer = (public-key = kHDoekeYhBvfW9a9UQ+UCmpbG423eejTjcjW+DT+JF0=, allowed-ips = 10.7.0.1/32, endpoint = 127.0.0.1:51820, keepalive = 0))
+peer = (public-key = kHDoekeYhBvfW9a9UQ+UCmpbG423eejTjcjW+DT+JF0=, allowed-ips = 10.7.0.1/32, endpoint = 127.0.0.1:51820, keepalive = 0)
